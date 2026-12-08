@@ -1,4 +1,5 @@
 // Singleton object
+// const tinder = new Object()
 const tinderUser = {}
 tinderUser.id = "123gasg"
 tinderUser.name = "Sammy"
@@ -29,6 +30,8 @@ const obj3 = {obj1 , obj2}
 const obj4 = Object.assign(obj1, obj2) // in this case target === returnedTaget ie saare objects object1 me jaa rahe honge
 const obj5 = Object.assign({}, obj1, obj2) // optional parameter but garrenteed object result
 // console.log(obj4)
+console.log(obj1==obj4) // true 
+console.log(obj1==obj5) // false jabki obj4 anf obj5 give same result then why they are different
 console.log(obj5) // both gives same ans 
 
 // SO REAL SYNTAX
@@ -57,8 +60,8 @@ console.log(users[1].email)
  
 console.log(tinderUser)
 
-// console.log(Object.keys(tinderUser)) // array of keys 
-// console.log(typeof Object.keys(tinderUser))  // but type is object
+console.log(Object.keys(tinderUser)) // array of keys 
+console.log(typeof Object.keys(tinderUser))  // but type is object
 
 // console.log(Object.values(tinderUser)) // array of keys 
 // console.log(typeof Object.values(tinderUser))  // but type is object

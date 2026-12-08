@@ -1,7 +1,7 @@
 // main things in JS are objects and web events
 // two methods of making objects 
 // By Constructors and By Literals
-// jab ham literals ki tarah declare karte hai to singleton nhi banta hai 
+// jab ham literals ki tarah declare karte hai to singleton nhi banta hai  singleton means wo apne tarah ka ek objects hai 
 // jab constructors se declare karte hai to singleton banta hai 
 // contructor method=> object.create
 // literals methods=> const UserJS = {}
@@ -32,6 +32,9 @@ const JsUser = {
 // console.log(JsUser["full name"])
 console.log(JsUser[mySym])
 console.log(JsUser.mySym) 
+
+console.log(typeof mySym)
+console.log(typeof "mySym") 
 
 // difference btw  mySym: "mykey1", // Normal String and
  //   [mySym]: "mykey1", // Symbol String
